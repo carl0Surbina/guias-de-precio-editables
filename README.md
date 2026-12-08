@@ -23,7 +23,7 @@ Cada sede del portafolio cuenta con una página autocontenida (HTML, CSS y JavaS
 | 1 | The Carolina Barn | `carolinabarn-pricing.html` |
 | 2 | The Reserve | `reserve-pricing.html` |
 | 3 | Creekside | `creekside-pricing.html` |
-| 4 | Driftwood | `driftwood-pricing.html` |
+| 4 | Driftwood (Guntersville, Alabama) | `driftwood-pricing.html` |
 | 5 | Launch Pointe | `launchpointe-pricing.html` |
 | 6 | Milagro Winery | `milagro-pricing.html` |
 | 7 | River Garden | `rivergarden-pricing.html` |
